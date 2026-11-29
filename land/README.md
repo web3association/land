@@ -28,6 +28,6 @@ This resource explains the reasoning behind that proposal, the choices needed to
 ## What is not covered
 
 * A specific tax rate, complete budget or single ownership system.
-* Natural resources other than sites, such as minerals, oil and water, which the Tax resource covers.
+* Natural resources other than sites, such as minerals, oil and water, which the [Tax resource](https://tax.economy2.org) covers.
 * Planning and housing policy beyond how they interact with land value taxation.
 * Legal guidance on introducing a land value tax in any particular country.
