@@ -35,7 +35,7 @@ Show the existing bill, proposed bill and net change. Distinguish property-level
 
 ## Test assumptions and implementation
 
-Vary assessment errors, rates, exemptions, phase-in schedules and price assumptions. Report concentrated losses as well as averages. The [model-town example](../introduction-and-scope/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md) demonstrates the calculation logic without claiming to forecast a real city.
+Vary assessment errors, rates, exemptions, phase-in schedules and price assumptions. Report concentrated losses as well as averages. The [model-town example](../evidence-and-worked-examples/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md) demonstrates the calculation logic without claiming to forecast a real city.
 
 Prepare sample notices, correction procedures, staffing and an appeals budget before bills depend on the model. Record outcome measures before implementation: assessments, appeals, arrears, sales, rents, construction and distribution.
 

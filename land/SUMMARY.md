@@ -3,11 +3,10 @@
 * [Overview](README.md)
 * [Foreword and disclaimers](foreword-and-disclaimers.md)
 
-## Introduction and scope
+## Introduction <a href="#introduction-and-scope" id="introduction-and-scope"></a>
 
-* [Land value taxation: proposal and scope](introduction-and-scope/proposal-and-scope.md)
+* [Land value taxation at a glance](introduction-and-scope/proposal-and-scope.md)
 * [A simple worked example](introduction-and-scope/a-simple-worked-example.md)
-* [A model town: tax bills, land prices and sensitivity tests](introduction-and-scope/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md)
 * [Common questions](introduction-and-scope/common-questions.md)
 
 ## Land and ownership
@@ -49,6 +48,7 @@
 * [What the evidence establishes and what remains uncertain](evidence-and-worked-examples/evidence-register-and-research-priorities.md)
 * [How much is land worth?](evidence-and-worked-examples/how-much-is-land-worth.md)
 * [Examples behind the land problem](evidence-and-worked-examples/examples-behind-the-land-problem.md)
+* [A model town: tax bills, land prices and sensitivity tests](evidence-and-worked-examples/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md)
 
 ## Land tax systems and proposals <a href="#real-world-land-tax-systems" id="real-world-land-tax-systems"></a>
 
@@ -59,14 +59,14 @@
 * [South Korea: assessing land at scale](real-world-land-tax-systems/south-korea-assessing-land-at-scale.md)
 * [Current proposals and enabling legislation](real-world-land-tax-systems/current-proposals-and-enabling-legislation.md)
 
-## Background and related reforms
+## Background <a href="#background-and-related-reforms" id="background-and-related-reforms"></a>
 
 * [Henry George and Progress and Poverty](background-and-related-reforms/henry-george-and-progress-and-poverty.md)
 * [Public land leasing, community land trusts and value capture](background-and-related-reforms/singapore-and-hong-kong-public-land-leasing.md)
-* [Connections to money and organisational reform](background-and-related-reforms/connections-to-money-and-organisational-reform.md)
 
-## Resources and reading appendix <a href="#resources" id="resources"></a>
+## Resources
 
+* [Connections to related resources](resources/connections-to-money-and-organisational-reform.md)
 * [Glossary](resources/glossary.md)
+* [Sources and further reading](resources/resources-and-further-reading.md)
 * [Data, tools and implementation workflows](resources/data-tools-and-implementation-workflows.md)
-* [Resources and further reading](resources/resources-and-further-reading.md)

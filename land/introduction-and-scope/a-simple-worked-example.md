@@ -40,4 +40,4 @@ Under the original tax, an improvement adding Â£100,000 to building value adds Â
 
 The empty site also loses the tax advantage of having no building. Its owner can develop, lease, sell or keep holding it while paying the charge.
 
-This compares tax bills. It does not forecast rents, prices or development. The [expanded model town](a-model-town-tax-bills-land-prices-and-sensitivity-tests.md) follows different households and tests other assumptions.
+This compares tax bills. It does not forecast rents, prices or development. The [expanded model town](../evidence-and-worked-examples/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md) follows different households and tests other assumptions.

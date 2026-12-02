@@ -36,7 +36,7 @@ Construction costs, interest rates and planning also shape affordability.
 
 ## Who gains and who loses in one example
 
-In the [model town](../introduction-and-scope/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md), the owner of a detached home on a large plot faces a £4,500 increase in the annual bill. A household with a modest income might need [deferral](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) to stay in the home.
+In the [model town](../evidence-and-worked-examples/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md), the owner of a detached home on a large plot faces a £4,500 increase in the annual bill. A household with a modest income might need [deferral](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) to stay in the home.
 
 The landlord of a flat in the same model saves £1,200 a year. What the tenant pays depends on comparable rents and the terms of the tenancy.
 

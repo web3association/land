@@ -58,4 +58,4 @@ Redevelopment and changing demand can put pressure on tenants. Tenant protection
 
 Relief reduces collectable revenue or moves costs elsewhere, and permanent exclusions can leave similar owners paying different amounts. Keeping every bill unchanged would prevent the intended redistribution, while abrupt adjustment can create avoidable hardship. A credible proposal explains how it balances those objectives, with published review points.
 
-Report outcomes by income, tenure, debt and geography. The [ACT example](../real-world-land-tax-systems/new-south-wales-and-the-act-valuation-and-tax-transition.md) illustrates a gradual fiscal shift, and the [model-town households](../introduction-and-scope/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md) include both gains and losses.
+Report outcomes by income, tenure, debt and geography. The [ACT example](../real-world-land-tax-systems/new-south-wales-and-the-act-valuation-and-tax-transition.md) illustrates a gradual fiscal shift, and the [model-town households](../evidence-and-worked-examples/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md) include both gains and losses.

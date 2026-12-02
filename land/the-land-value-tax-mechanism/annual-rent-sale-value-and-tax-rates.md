@@ -16,7 +16,7 @@ The bills match in these examples, but the percentages refer to different things
 
 ## The tax can change the sale value
 
-Buyers can offer less for land that comes with a permanent annual tax. If the charge is based on sale value, that lower price can also reduce the amount the tax raises at a fixed rate. The [model town](../introduction-and-scope/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md) shows the calculation.
+Buyers can offer less for land that comes with a permanent annual tax. If the charge is based on sale value, that lower price can also reduce the amount the tax raises at a fixed rate. The [model town](../evidence-and-worked-examples/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md) shows the calculation.
 
 In the simplest case, with constant rent and a 4% discount rate, a tax at rate _t_ on sale value collects the share _t_ ÷ (4% + _t_) of the annual rent:
 
