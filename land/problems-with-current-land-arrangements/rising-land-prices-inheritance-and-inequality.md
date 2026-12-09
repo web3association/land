@@ -1,3 +1,9 @@
+---
+description: >-
+  How rising land prices widen wealth gaps across generations and raise entry
+  costs without adding housing.
+---
+
 # Land prices, inequality and housing access
 
 A rising land price can increase one household's wealth while increasing another household's cost of entry. The same gain has different consequences depending on who already owns the land. A land value tax changes entry costs, the treatment of new housing and who shares in location value.

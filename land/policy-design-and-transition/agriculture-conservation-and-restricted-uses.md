@@ -1,3 +1,9 @@
+---
+description: >-
+  How a value-based land tax treats farmland, environmental conservation,
+  planning restrictions and communal or customary tenure.
+---
+
 # Agriculture, conservation and restricted uses
 
 A value-based tax follows what a site is worth, rather than the number of hectares. A large farm can have less site value than a small urban plot.

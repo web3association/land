@@ -1,3 +1,9 @@
+---
+description: >-
+  How to choose a fiscal objective, calculate land-tax rates from the covered
+  base, account for changing values and allocate receipts.
+---
+
 # Setting rates, replacing taxes and using revenue
 
 A rate should follow a defined revenue objective and a clearly specified tax base. LVT defines where a charge falls. The complete policy also decides how much to collect and what changes elsewhere in the budget.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How public investment, transport and productivity gains raise surrounding
+  location rents and concentrate benefits in existing land titles.
+---
+
 # Who receives the gains from progress?
 
 A more productive and desirable place creates benefits, but that does not settle who receives them. Where access is privately controlled, part of the gain reaches existing landowners through higher site rents or prices, even when the improvement comes from public investment or other people's activity. This is the question Henry George put at the centre of [Progress and Poverty](../background-and-related-reforms/henry-george-and-progress-and-poverty.md) in 1879.

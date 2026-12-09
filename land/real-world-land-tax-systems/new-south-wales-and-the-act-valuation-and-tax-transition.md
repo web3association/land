@@ -1,3 +1,9 @@
+---
+description: >-
+  How New South Wales conducts separate land valuations and how the Australian
+  Capital Territory is phasing out stamp duty in favour of land-based rates.
+---
+
 # New South Wales and the ACT: valuation and tax transition
 
 Australian examples provide useful evidence of administrative practice and the sequencing of tax reform. New South Wales illustrates separate land valuation, while the ACT illustrates an extended shift in the sources of public revenue.

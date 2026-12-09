@@ -1,3 +1,9 @@
+---
+description: >-
+  How phasing, tax deferral, coordinated tax reductions and hardship safeguards
+  manage cash-flow and asset-value adjustments during transition.
+---
+
 # Transition: phasing, existing owners and low incomes
 
 A long-run improvement can create difficult adjustments for people with existing commitments. Valuable land is wealth, but it is not necessarily cash income, and a larger annual bill can be difficult for someone with little income, substantial debt or limited ability to move. Transition determines when liabilities change, when old taxes disappear and who receives protection.

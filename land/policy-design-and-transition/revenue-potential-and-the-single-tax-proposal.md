@@ -1,3 +1,10 @@
+---
+description: >-
+  What land-wealth estimates imply for annual revenue, why spendable receipts
+  fall below gross site rent and how partial shifts differ from the single-tax
+  proposal.
+---
+
 # Revenue potential and the single-tax proposal
 
 Land can be a substantial source of public revenue. Whether it can replace every other tax is a stronger question requiring a separate fiscal case.

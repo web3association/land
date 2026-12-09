@@ -1,3 +1,9 @@
+---
+description: >-
+  Why scarcity of access, natural features, surrounding communities and public
+  investment create site value and location rent.
+---
+
 # Why locations have value
 
 A location is valuable because of what it makes accessible. A small site near jobs, customers and transport can offer more than a large area far from them. People therefore compete for particular places, rather than for interchangeable pieces of ground.

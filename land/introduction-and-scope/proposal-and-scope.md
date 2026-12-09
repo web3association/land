@@ -1,4 +1,10 @@
-# Land value taxation: proposal and scope
+---
+description: >-
+  How a recurring tax on site value works, the six-step case for it and what
+  depends on the wider policy package.
+---
+
+# Land value taxation at a glance
 
 A land value tax, or LVT, is a recurring tax on the assessed value of a site, excluding buildings and other qualifying improvements. It charges for holding a valuable location, rather than for the amount someone has built there.
 

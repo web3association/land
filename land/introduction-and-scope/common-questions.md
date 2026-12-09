@@ -1,8 +1,10 @@
+---
+description: >-
+  Short answers to frequent questions about land value taxation, homeowner
+  bills, incidence, fairness and transition.
+---
+
 # Common questions
-
-Short answers with links to the relevant reasoning and evidence. This page can be used independently of the main reading route.
-
-
 
 ## What exactly is taxed?
 
@@ -18,7 +20,7 @@ It applies to the land under a home. Whether the total bill rises depends on the
 
 ## Would most homeowners pay more or less?
 
-Suppose a town replaces a uniform tax on land and buildings with a uniform tax on land alone that raises the same total. Using the same assessments and before reliefs, a property’s bill rises if land accounts for a greater share of its value than it does across the tax base as a whole. Vacant lots and modest homes on valuable plots can therefore pay more. Homes with a smaller share of their value in land can pay less. How many homeowners gain depends on local property values and the design of the reform. The [worked example](a-simple-worked-example.md) shows how the bills change.
+Suppose a town replaces a uniform tax on land and buildings with a uniform tax on land alone that raises the same total. Using the same assessments and before reliefs, a property's bill rises if land accounts for a greater share of its value than it does across the tax base as a whole. Vacant lots and modest homes on valuable plots can therefore pay more. Homes with a smaller share of their value in land can pay less. How many homeowners gain depends on local property values and the design of the reform. The [worked example](a-simple-worked-example.md) shows how the bills change.
 
 
 

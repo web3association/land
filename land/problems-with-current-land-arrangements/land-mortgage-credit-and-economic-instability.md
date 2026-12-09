@@ -1,3 +1,9 @@
+---
+description: >-
+  How rising land prices and mortgage lending reinforce each other in credit
+  cycles and how a recurring land charge interacts with financial stability.
+---
+
 # Land, mortgage credit and economic instability
 
 Land prices and mortgage credit can reinforce each other. Higher prices support more borrowing, while more borrowing supports higher bids. If the process reverses, asset prices can fall while debts remain.

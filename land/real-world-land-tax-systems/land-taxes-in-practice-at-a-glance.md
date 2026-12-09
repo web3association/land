@@ -1,3 +1,9 @@
+---
+description: >-
+  A comparative summary of real-world land-tax systems, split-rate regimes and
+  enabling proposals.
+---
+
 # Land taxes in practice at a glance
 
 This table summarises the systems described in this resource. Each row links to the page with the detail and sources.

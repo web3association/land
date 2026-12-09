@@ -1,3 +1,9 @@
+---
+description: >-
+  How public land leasing in Singapore and Hong Kong, community land trusts and
+  development value capture compare with an annual land value tax.
+---
+
 # Public land leasing, community land trusts and value capture
 
 An annual LVT is one way to distribute location value. Public leasing, community land trusts and development-related charges can pursue related objectives through different ownership, contractual and fiscal arrangements.

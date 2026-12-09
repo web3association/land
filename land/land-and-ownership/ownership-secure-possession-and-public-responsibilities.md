@@ -1,3 +1,9 @@
+---
+description: >-
+  How land value taxation can share location value while preserving secure
+  tenure, private use and clear legal responsibilities.
+---
+
 # Ownership, secure possession and public responsibilities
 
 Land ownership is a bundle of rights and obligations. It can provide occupation, control over use, income, transfer and inheritance, subject to other people's rights and the law.

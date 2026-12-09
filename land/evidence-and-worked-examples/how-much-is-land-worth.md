@@ -1,3 +1,9 @@
+---
+description: >-
+  What national balance sheets and housing-price decompositions show about the
+  scale, variation and long-run growth of land values.
+---
+
 # How much is land worth?
 
 Land is a major component of wealth, but there is no single estimate that answers every question. The amount depends on which places, interests and resources are counted, the valuation date and the method used.

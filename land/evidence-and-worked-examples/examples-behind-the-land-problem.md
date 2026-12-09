@@ -1,3 +1,10 @@
+---
+description: >-
+  Real-world cases including London's Jubilee Line Extension, Urban3's Asheville
+  study and Detroit's 2023 tax-shift projections illustrating location value and
+  urban land use.
+---
+
 # Examples behind the land problem
 
 These examples support different parts of the diagnosis: public investment and land values, the use of urban sites, housing support and the taxation of improvements.

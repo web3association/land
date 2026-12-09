@@ -1,3 +1,9 @@
+---
+description: >-
+  How land-only, split-rate and combined property tax bases differ and how land
+  value taxation compares with transaction, vacancy and development charges.
+---
+
 # What is taxed: land, buildings and split rates
 
 LVT applies to the assessed value of a site, excluding buildings and other qualifying improvements. It taxes value rather than area: a small valuable location can attract a higher charge than a large low-value one.

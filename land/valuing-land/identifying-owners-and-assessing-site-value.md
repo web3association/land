@@ -1,3 +1,9 @@
+---
+description: >-
+  How parcel registers, clear legal definitions and complementary valuation
+  methods separate site value from buildings.
+---
+
 # Identifying owners and assessing site value
 
 An LVT needs a defensible account of what is taxable, who is liable and what each site is worth.

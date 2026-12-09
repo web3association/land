@@ -1,3 +1,9 @@
+---
+description: >-
+  Why regular revaluations, transparent notices, accessible appeals and funded
+  assessment institutions keep land valuations accurate and trusted.
+---
+
 # Revaluation, assessment quality and appeals
 
 A site assessment can become outdated as places, permissions and markets change. An LVT therefore needs regular revaluation and effective correction, as well as a credible initial method.

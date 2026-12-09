@@ -1,3 +1,9 @@
+---
+description: >-
+  The distinction between taxing annual site rent and taxing sale value, and how
+  capitalisation shrinks a sale-value tax base.
+---
+
 # Annual rent, sale value and tax rates
 
 A rate is meaningful only when its base is clear. A percentage of annual site rent is different from the same percentage of land's sale value.

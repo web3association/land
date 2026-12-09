@@ -1,3 +1,9 @@
+---
+description: >-
+  How Estonia's land tax and Baden-Württemberg's modified land-value property
+  tax organise valuation, local rates and homeowner reliefs.
+---
+
 # Estonia and Baden-Württemberg: land-based tax systems
 
 Operating systems show how land-based taxation can be organised in practice. They also show why the details of assessment, relief and local authority matter.

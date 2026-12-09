@@ -1,3 +1,9 @@
+---
+description: >-
+  How uneven land values across regions affect local fiscal capacity and how
+  equalisation transfers can balance local incentives with fair public services.
+---
+
 # Local revenue, regional inequality and equalisation
 
 Land can provide a geographically identifiable revenue base, but its value differs greatly between places, and a locality's spending needs may not match its land values. A proposal must therefore decide who collects the revenue and how resources are shared between areas.

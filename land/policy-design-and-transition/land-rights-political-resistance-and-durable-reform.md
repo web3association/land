@@ -1,3 +1,9 @@
+---
+description: >-
+  Why land-tax reform faces organised opposition across owners, lenders and
+  councils, and what transparent design makes reform politically durable.
+---
+
 # Land rights, political resistance and durable reform
 
 Land policy affects homes, family wealth, businesses, public budgets and the meaning of secure possession. Resistance cannot be understood solely as a failure to appreciate an economic argument.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How legal liability, price capitalisation and market rents determine whether
+  existing owners, future buyers or tenants bear a land value tax.
+---
+
 # Who pays: owners, buyers and tenants
 
 The person legally responsible for a tax is not necessarily the person who ultimately bears its cost. Land taxation raises three separate questions: who receives the bill, whose cash flow changes and whose asset value changes.

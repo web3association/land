@@ -1,3 +1,9 @@
+---
+description: >-
+  How taxes on buildings, earnings and transactions penalise production while
+  low holding costs favour keeping valuable land underused.
+---
+
 # Taxing work and improvement while favouring land holding
 
 Public revenue must come from somewhere. Collecting it from earnings, buildings and useful activity while leaving much location value private places the burden on what people produce, rather than on the scarce locations they control. Replacing a tax on buildings with a tax on land removes that penalty.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How property payments separate produced buildings and improvements from
+  location value and economic site rent.
+---
+
 # Land, improvements and site rent
 
 A property payment usually buys a package: access to a location, use of a building and sometimes maintenance or other services. Understanding land taxation begins by separating those elements.

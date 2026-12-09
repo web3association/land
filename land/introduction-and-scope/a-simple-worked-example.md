@@ -1,3 +1,10 @@
+---
+description: >-
+  An illustrative three-site comparison showing how shifting from a combined
+  property tax to a land-only tax changes individual bills and improvement
+  incentives.
+---
+
 # A simple worked example
 
 Imagine three neighbouring sites with the same area, access and planning permission. Each has an assessed land value of £300,000. One contains a home, one an apartment building and one is empty. The figures are illustrative and use unchanged starting assessments.

@@ -1,3 +1,9 @@
+---
+description: >-
+  A dated overview of recent US enabling legislation in Virginia and Kentucky
+  alongside Detroit's unpassed land-tax proposal.
+---
+
 # Current proposals and enabling legislation
 
 Land-tax reform moves through distinct stages: a proposal, legal authority, local adoption, administration and observable results. Confusing these stages can turn an encouraging political development into an unsupported claim of success.

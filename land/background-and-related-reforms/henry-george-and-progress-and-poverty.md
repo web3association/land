@@ -1,3 +1,9 @@
+---
+description: >-
+  Henry George's 1879 argument linking land rent to persistent poverty and the
+  historical reform movements it inspired.
+---
+
 # Henry George and Progress and Poverty
 
 Why can poverty persist while productive power and wealth increase? Henry George made that question the starting point of Progress and Poverty, published in 1879. His answer placed access to land at the centre of distribution.
@@ -30,7 +36,7 @@ Fairhope began in 1894 as a community inspired by single-tax ideas. Its corporat
 
 ## Support across the political spectrum
 
-[Adam Smith](https://www.gutenberg.org/ebooks/3300) distinguished taxing ground rents from taxing house rents. [Winston Churchill](https://www.gutenberg.org/ebooks/18419) defended the 1909 Budget’s land duties, and [Milton Friedman](https://digitalcollections.hoover.org/internal/media/dispatcher/214495/full) called a tax on unimproved land value the “least bad tax”. The [Mirrlees Review](https://ifs.org.uk/books/16-taxation-land-and-property) gives a modern account of the economic case.
+[Adam Smith](https://www.gutenberg.org/ebooks/3300) distinguished taxing ground rents from taxing house rents. [Winston Churchill](https://www.gutenberg.org/ebooks/18419) defended the 1909 Budget's land duties, and [Milton Friedman](https://digitalcollections.hoover.org/internal/media/dispatcher/214495/full) called a tax on unimproved land value the "least bad tax". The [Mirrlees Review](https://ifs.org.uk/books/16-taxation-land-and-property) gives a modern account of the economic case.
 
 
 

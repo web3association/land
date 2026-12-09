@@ -1,3 +1,9 @@
+---
+description: >-
+  How South Korea uses representative reference parcels, comparison tables and
+  professional review to assess individual land values nationwide.
+---
+
 # South Korea: assessing land at scale
 
 South Korea provides a practical example of a system that separately assesses land across many parcels. Its relevance is administrative: representative sites, common comparisons and professional review can make individual land assessments feasible at scale.

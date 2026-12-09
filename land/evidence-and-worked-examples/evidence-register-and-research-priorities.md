@@ -1,3 +1,9 @@
+---
+description: >-
+  A map of what economic theory, empirical studies, models and operating tax
+  systems establish about land value taxation and where uncertainty remains.
+---
+
 # What the evidence establishes and what remains uncertain
 
 The case for LVT combines an efficiency argument, a distributive principle and predictions about actual outcomes. These do not all have the same evidential status. This page reviews the kinds of evidence, then maps each main claim to its support and to what is still unknown.

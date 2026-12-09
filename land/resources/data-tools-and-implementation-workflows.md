@@ -1,3 +1,9 @@
+---
+description: >-
+  A practical workflow for assembling parcel baselines, choosing modelling tools
+  and evaluating complete local land-tax shifts.
+---
+
 # Data, tools and implementation workflows
 
 A practical LVT proposal needs a reproducible path from parcel records to assessments, tax bills and an evaluation plan. A map or a model is useful when its inputs, assumptions and limits can be inspected.

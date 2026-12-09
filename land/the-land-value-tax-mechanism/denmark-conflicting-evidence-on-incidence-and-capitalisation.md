@@ -1,3 +1,10 @@
+---
+description: >-
+  Why two major studies of Denmark's municipal land-tax reform reach opposing
+  conclusions on sale-price capitalisation and what that means for policy
+  design.
+---
+
 # Denmark: conflicting evidence on incidence and capitalisation
 
 Denmark provides an important test of a central LVT prediction: whether a persistent change in land-tax liability is reflected in the price buyers pay. Studies using the Danish municipal reform reach different conclusions.

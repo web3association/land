@@ -1,3 +1,9 @@
+---
+description: >-
+  Empirical evidence on construction, housing density and policy reversals
+  across Pennsylvania's split-rate municipalities.
+---
+
 # Pennsylvania: split-rate taxation and development
 
 Pennsylvania provides an important body of evidence because several municipalities have taxed land more heavily than buildings. These reforms allow researchers to examine actual changes in the relative taxation of sites and improvements.
@@ -40,7 +46,7 @@ Two Pennsylvania cities abandoned their land-based taxes, and both are often cit
 
 
 
-## **What these cases show**
+## What these cases show
 
 Several lessons are well established:
 
