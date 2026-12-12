@@ -11,7 +11,7 @@ Denmark provides an important test of a central LVT prediction: whether a persis
 
 That disagreement belongs in the account of the evidence, alongside the standard economic model.
 
-
+<br>
 
 ## The prediction being tested
 
@@ -19,19 +19,19 @@ If a site yields the same benefits but carries a higher expected permanent charg
 
 This is a prediction about asset prices. A study of sale prices does not automatically identify the change in tenants' rents or the complete distribution of gains and losses.
 
-
+<br>
 
 ## The 2018 finding
 
 [Høj, Jørgensen and Schou's Land Tax Changes and Full Capitalisation](https://onlinelibrary.wiley.com/doi/full/10.1111/1475-5890.12163) reports evidence consistent with full capitalisation at reasonable discount rates. It supports the asset-price channel in its setting and informs the treatment of existing owners and future buyers.
 
-
+<br>
 
 ## The 2024 challenge
 
 [Nielsson, Wroblewski and Yding's November 2024 working paper](https://ckwroblewski.github.io/research/LVT_draft.pdf) instead estimates no residential sale-price effect and rejects full capitalisation under its main assumptions. It also reports null development effects. The authors discuss regulated rents with permitted tax pass-through as a possible explanation, not a direct experiment measuring tenant-rent increases. Their owner-occupied results make a simple rental-only explanation incomplete.
 
-
+<br>
 
 ## How to read the disagreement
 
@@ -39,7 +39,7 @@ Do not select a paper solely because its result matches the preferred story. Com
 
 A useful comparison should separate three questions: whether the studies estimate the same object, why their estimates differ, and how far either result travels to other housing institutions. The linked 2024 paper is the November working-paper version.
 
-
+<br>
 
 ## Implications for policy design
 

@@ -8,7 +8,7 @@ description: >-
 
 Land prices and mortgage credit can reinforce each other. Higher prices support more borrowing, while more borrowing supports higher bids. If the process reverses, asset prices can fall while debts remain.
 
-
+<br>
 
 ## The feedback loop
 
@@ -22,13 +22,13 @@ Where access to desirable locations is constrained:
 
 The strength of the loop depends on lending rules, interest rates, expectations and the ability to supply additional housing.
 
-
+<br>
 
 ## Buying land is different from building
 
 A loan to buy an existing site transfers control. A loan to fund a new building can add useful space. Rising land prices can increase wealth and collateral without any additional building or machine.
 
-
+<br>
 
 ## Why this matters for land taxation
 

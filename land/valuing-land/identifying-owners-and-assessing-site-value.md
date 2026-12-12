@@ -8,19 +8,19 @@ description: >-
 
 An LVT needs a defensible account of what is taxable, who is liable and what each site is worth.
 
-
+<br>
 
 ## Identify who is liable
 
 A parcel register connects boundaries and addresses to owners or other holders of taxable rights. It needs procedures for leases, shared ownership, subdivisions and disputed or incomplete records. Missing paperwork is not proof that land is unclaimed, and customary and collective rights must be recognised alongside registered titles.
 
-
+<br>
 
 ## Ask a consistent valuation question
 
 Specify the valuation date, permitted uses, relevant restrictions and treatment of improvements. Valuing hypothetical unrestricted development answers a different question from valuing actual lawful uses. A clear definition comes before choosing a method.
 
-
+<br>
 
 ## Use several kinds of evidence
 
@@ -34,7 +34,7 @@ Specify the valuation date, permitted uses, relevant restrictions and treatment 
 
 Methods can complement one another, and unusual sites may require individual review.
 
-
+<br>
 
 ## Test the land value itself
 

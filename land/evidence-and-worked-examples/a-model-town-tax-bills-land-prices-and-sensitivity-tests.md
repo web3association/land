@@ -10,7 +10,7 @@ The [introductory example](../introduction-and-scope/a-simple-worked-example.md)
 
 All figures are illustrative. The model is a tool for reasoning, not evidence of how an actual town will respond.
 
-
+<br>
 
 ## The fixed-revenue comparison
 
@@ -18,7 +18,7 @@ Each site initially has £300,000 of assessed land. The buildings are assessed a
 
 Replacing it using the initial £900,000 land base requires a rate of 2⅓ per cent. Each site pays £7,000. The home pays £1,000 more, the apartment property £5,000 less and the empty plot £4,000 more.
 
-
+<br>
 
 ## Vary the relative site values
 
@@ -33,7 +33,7 @@ Now suppose the sites are assessed at £240,000, £360,000 and £300,000 while t
 
 This changes the allocation compared with the equal-site version. These bills are not a comparison with a newly recalculated property-tax baseline; the exercise isolates the effect of the land assessments.
 
-
+<br>
 
 ## Vary the budget rule
 
@@ -41,7 +41,7 @@ If all land assessments fell by 20 per cent, a fixed rate of 2⅓ per cent would
 
 The two policies respond differently to market conditions. Neither result demonstrates how the land market would actually adjust to the tax.
 
-
+<br>
 
 ## Examine sale-price adjustment separately
 
@@ -55,7 +55,7 @@ At a 1 per cent tax rate, the value becomes £240,000 and the annual tax is £2,
 
 That calculation assumes constant rent, no growth and no offsetting tax removal. It should not be mechanically applied to the town's revenue-neutral replacement.
 
-
+<br>
 
 ## Following four households through one reform
 
@@ -80,7 +80,7 @@ The car park is not a household, but it shows where much of the burden moves. It
 
 A reform that also used land receipts to cut another tax or fund new services would add a further gain to each household's position. This version keeps services unchanged to isolate the effect of the tax shift.
 
-
+<br>
 
 ## Use the model to reveal uncertainty
 

@@ -10,7 +10,7 @@ Land ownership is a bundle of rights and obligations. It can provide occupation,
 
 Reform should preserve the useful functions of those arrangements while changing how location value is shared.
 
-
+<br>
 
 ## Why secure tenure matters
 
@@ -18,7 +18,7 @@ A household needs dependable access to its home. A business needs time to organi
 
 People are more willing to maintain and improve premises when they expect to benefit from doing so. Secure rights also leave many decisions with the people who have local knowledge. These benefits can exist under ownership, protected leases and other legitimate tenure arrangements.
 
-
+<br>
 
 ## Occupation and ownership can differ
 
@@ -26,7 +26,7 @@ An occupier may rent from an owner. A leaseholder can hold long-term rights whil
 
 A land tax must therefore identify who is liable. It cannot assume that the person living or working on a site owns it.
 
-
+<br>
 
 ## Buying a claim and creating value
 
@@ -34,7 +34,7 @@ Someone may work and save for years to buy land. That effort is real. But a purc
 
 This leaves two separate questions: how future site value should be shared, and how reform should treat commitments made under the previous rules. Existing mortgages and low cash incomes make the second question important.
 
-
+<br>
 
 ## What reform should preserve
 

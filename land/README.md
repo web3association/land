@@ -8,7 +8,7 @@ Land value taxation proposes a different balance between private use and shared 
 
 This resource explains the reasoning behind that proposal, the choices needed to make it workable, and the evidence for its expected effects. The argument builds on Henry George's distinction between land and improvements, while its practical conclusions depend on contemporary evidence and the design of each reform.
 
-
+<br>
 
 ## What is covered
 
@@ -23,7 +23,7 @@ This resource explains the reasoning behind that proposal, the choices needed to
 * **Background:** Henry George's ideas, and public land leasing, community land trusts and value capture.
 * **Resources:** Connections to the related resources, a glossary, sources and further reading, and data and tools for implementation.
 
-
+<br>
 
 ## What is not covered
 

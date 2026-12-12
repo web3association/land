@@ -10,7 +10,7 @@ Australian examples provide useful evidence of administrative practice and the s
 
 Their actual legal bases, exemptions and institutions remain important when drawing lessons elsewhere.
 
-
+<br>
 
 ## Separate valuation in New South Wales
 
@@ -20,7 +20,7 @@ The [official valuation explanation](https://www.nsw.gov.au/housing-and-construc
 
 This is practical evidence that separately assessing land is an established administrative activity. It does not imply that every existing assessment is exact or that NSW's exemptions match an alternative proposal's objectives.
 
-
+<br>
 
 ## A gradual fiscal shift in the ACT
 
@@ -28,7 +28,7 @@ The ACT began a 20-year tax-reform programme in 2012, shifting reliance from dut
 
 The [rates documentation](https://www.revenue.act.gov.au/rates-and-property-charges/rates) refers to average unimproved value in the calculation system. The ACT also has a distinctive leasehold context and other property charges, so its arrangements should not be described as a simple nationwide single-tax model.
 
-
+<br>
 
 ## Lessons about implementation
 
@@ -36,7 +36,7 @@ These cases separate several tasks that are sometimes bundled together: determin
 
 They also show the importance of communication. A valuation notice is different from a tax bill, and a higher assessment does not necessarily imply the same percentage increase in liability.
 
-
+<br>
 
 ## What further evidence is needed
 

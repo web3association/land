@@ -10,7 +10,7 @@ Land-tax reform moves through distinct stages: a proposal, legal authority, loca
 
 This snapshot is dated 7 November 2026. The linked official sources identify the powers and documents discussed.
 
-
+<br>
 
 ## Virginia: specified local powers
 
@@ -18,7 +18,7 @@ Virginia's [Code, section 58.1-3221.1](https://law.lis.virginia.gov/vacode/title
 
 For these newly added cities, the building rate must remain above zero and cannot exceed the land rate. This is authority for a split-rate arrangement in specified places, not a statewide pure LVT or evidence of observed effects after local implementation.
 
-
+<br>
 
 ## Kentucky: a geographically limited option
 
@@ -26,7 +26,7 @@ Kentucky's [enacted HB 607 record](https://apps.legislature.ky.gov/record/26rs/h
 
 The Louisville context and geographic limitation matter. The measure should not be described as permission for every Kentucky town to adopt the same arrangement. Local decisions about rates and administration are a further stage.
 
-
+<br>
 
 ## Detroit: distinguish projections from results
 
@@ -34,7 +34,7 @@ Detroit's [published proposal and estimator guidance](https://detroitmi.gov/node
 
 The plan needed state enabling legislation. The bills cleared a Michigan House committee in September 2023, but the final vote was postponed in October and the legislature adjourned for the year without passing them. The projections are therefore design material for a tax that was not adopted, not an evaluation of realised effects.
 
-
+<br>
 
 ## How to interpret the policy landscape
 

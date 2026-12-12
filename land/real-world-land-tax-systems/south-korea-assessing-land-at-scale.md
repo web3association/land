@@ -8,7 +8,7 @@ description: >-
 
 South Korea provides a practical example of a system that separately assesses land across many parcels. Its relevance is administrative: representative sites, common comparisons and professional review can make individual land assessments feasible at scale.
 
-
+<br>
 
 ## From reference sites to individual parcels
 
@@ -16,7 +16,7 @@ The [Korea Association of Property Appraisers](https://www.kapanet.or.kr/eng/sub
 
 The system connects detailed professional work on selected sites with a consistent process for a much larger population of parcels. Review includes appraisers, interested parties and the relevant committees. These institutional responsibilities matter as much as the calculation method.
 
-
+<br>
 
 ## An accessible account of the method
 
@@ -24,7 +24,7 @@ The system connects detailed professional work on selected sites with a consiste
 
 The transferable idea is not that every country should copy the same formula. It is that land valuation can combine reference evidence, systematic adjustments, data maintenance and an accountable review process.
 
-
+<br>
 
 ## What the example establishes
 
@@ -32,7 +32,7 @@ An operating assessment system answers part of the objection that land can never
 
 Its existence does not establish a particular tax rate, the distributional effects of collecting more land rent or the housing response to a new reform. Assessment capacity and evidence of tax outcomes are different questions.
 
-
+<br>
 
 ## Lessons for implementation
 

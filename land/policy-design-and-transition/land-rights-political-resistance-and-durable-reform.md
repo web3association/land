@@ -10,7 +10,7 @@ Land policy affects homes, family wealth, businesses, public budgets and the mea
 
 A durable reform needs legitimate authority, a workable transition and institutions people can scrutinise.
 
-
+<br>
 
 ## Recognise different interests
 
@@ -18,7 +18,7 @@ Owners can reasonably be concerned about cash flow, debt and changes to commitme
 
 Some interests conflict. The design process should make those conflicts explicit rather than present a favourable aggregate model as proof that no one loses.
 
-
+<br>
 
 ## Property wealth shapes political incentives
 
@@ -28,7 +28,7 @@ Other interests differ. A builder can benefit from reduced taxes on improvements
 
 Show these incentives in the local model. Build coalitions around specified benefits and accountable commitments, and publish who loses as well as who gains. Avoid presenting opposition solely as ignorance or every stakeholder as part of a single rent-seeking bloc.
 
-
+<br>
 
 ## Respect legitimate tenure
 
@@ -36,7 +36,7 @@ Registered private ownership is only one form of landholding. Customary, collect
 
 The [FAO's tenure guidelines](https://www.fao.org/cfs/policy-products/voluntary-guidelines-and-policy-recommendations/voluntary-guidelines-on-the-responsible-governance-of-tenure-of-land--fisheries-and-forests-in-the-context-of-national-food-security) provide a broader framework. Tax reform should not become a shortcut around unresolved claims or a presumption that unregistered land is available for allocation.
 
-
+<br>
 
 ## Establish lawful powers and responsibilities
 
@@ -44,7 +44,7 @@ An authority must know which institution can change the tax base, set rates, ass
 
 That legal work should precede detailed promises about implementation. The [Center for Land Economics' local policy guide](https://blog.landeconomics.org/p/enacting-land-value-return-in-your) usefully emphasises understanding the actual rules and preparing a concrete local proposal.
 
-
+<br>
 
 ## Build credibility through observable commitments
 
@@ -52,7 +52,7 @@ Clear tax replacements, published assessments, accessible appeals and transparen
 
 Pilots and phased implementation can generate operational evidence. They need stated evaluation criteria and a process for correcting problems, rather than a presumption that any difficulty proves success or failure in advance.
 
-
+<br>
 
 ## Durability is part of the mechanism
 

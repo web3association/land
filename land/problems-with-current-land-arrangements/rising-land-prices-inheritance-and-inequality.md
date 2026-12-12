@@ -8,7 +8,7 @@ description: >-
 
 A rising land price can increase one household's wealth while increasing another household's cost of entry. The same gain has different consequences depending on who already owns the land. A land value tax changes entry costs, the treatment of new housing and who shares in location value.
 
-
+<br>
 
 ## How ownership can reinforce advantage
 
@@ -18,7 +18,7 @@ A person receiving that help can enter ownership earlier or borrow less. Someone
 
 Inheritance can pass the difference on. Access therefore depends partly on claims acquired by previous generations, as well as on current work and saving.
 
-
+<br>
 
 ## A higher price adds no housing
 
@@ -28,7 +28,7 @@ This helps explain why increasing buyers' purchasing power can raise prices when
 
 Construction costs, interest rates and planning also shape affordability.
 
-
+<br>
 
 ## The response: what a land tax changes for households
 
@@ -38,7 +38,7 @@ Construction costs, interest rates and planning also shape affordability.
 
 **Public benefits beyond ownership.** As assessments are updated, a recurring land tax collects some of the increase in site value for public use. Receipts can support transport, schools, care, public space, transfers or lower taxes. A person can benefit without owning land, and a household with a higher land bill may receive an offset elsewhere.
 
-
+<br>
 
 ## Who gains and who loses in one example
 
@@ -48,7 +48,7 @@ The landlord of a flat in the same model saves £1,200 a year. What the tenant p
 
 A convincing proposal should compare the new bill, taxes removed, relief, transfers and services, and report separately on existing owners, future buyers, tenants and households with low incomes or substantial debts.
 
-
+<br>
 
 ## How the policies work together
 

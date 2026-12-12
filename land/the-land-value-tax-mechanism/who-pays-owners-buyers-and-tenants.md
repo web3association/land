@@ -8,13 +8,13 @@ description: >-
 
 The person legally responsible for a tax is not necessarily the person who ultimately bears its cost. Land taxation raises three separate questions: who receives the bill, whose cash flow changes and whose asset value changes.
 
-
+<br>
 
 ## Who receives the bill
 
 The law must identify the owner, long leaseholder or other party responsible. A tenant occupying a property is not automatically the taxpayer, and contracts and local rules can also affect payments.
 
-
+<br>
 
 ## Existing owners and future buyers
 
@@ -22,7 +22,7 @@ A buyer considers expected future costs. A credible permanent increase in tax ca
 
 An existing owner can therefore face a lower sale value as well as a higher annual bill. A later buyer may pay less upfront while taking on the continuing charge. Any mortgage debt stays the same unless separately changed.
 
-
+<br>
 
 ## Can landlords pass the tax to tenants?
 
@@ -32,7 +32,7 @@ An owner with a larger personal mortgage cannot charge more than competitors sim
 
 A building tax differs because it can discourage supplying additional space. Removing it can improve construction incentives, with possible effects on rents over time where development is feasible.
 
-
+<br>
 
 ## Why the full package matters
 
@@ -40,7 +40,7 @@ Rent regulation may permit specified tax costs to be passed on. Contracts, marke
 
 Spending the receipts on better transport or lower taxes can increase demand for a location. A resulting rent rise follows a different channel from a landlord adding a tax bill to an unchanged market rent.
 
-
+<br>
 
 ## What follows for design
 

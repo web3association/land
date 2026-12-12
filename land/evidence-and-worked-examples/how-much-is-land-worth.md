@@ -10,7 +10,7 @@ Land is a major component of wealth, but there is no single estimate that answer
 
 For this resource, the main concern is the value of sites excluding buildings and other qualifying improvements. A figure for all natural resources or all housing wealth measures something different.
 
-
+<br>
 
 ## What the estimates tell us
 
@@ -22,13 +22,13 @@ In the UK, the Office for National Statistics [national balance sheet](https://w
 
 The important starting point is scale and variation. Site value can account for a large share of property value in a desirable location and much less elsewhere. A national average hides the differences a tax system must actually administer.
 
-
+<br>
 
 ## Land prices and the growth of housing wealth
 
 [Knoll, Schularick and Steger](https://www.aeaweb.org/articles?id=10.1257/aer.20150501) study 14 advanced economies and attribute about 80% of the postwar house-price boom to rising land prices. Their historical decomposition makes land central to the housing-price story; it is not an estimate of the effects of LVT.
 
-
+<br>
 
 ## The range of US estimates
 
@@ -36,7 +36,7 @@ The important starting point is scale and variation. Site value can account for 
 
 This is a useful illustration of economic scale and measurement disagreement. It is neither a current consensus valuation nor a statistical confidence interval, and it measures asset value rather than annual public revenue.
 
-
+<br>
 
 ## Why methods disagree
 
@@ -44,7 +44,7 @@ One approach estimates total property value and subtracts the depreciated replac
 
 Compare like with like: residential versus all urban land, private versus public interests, the same year, and the same treatment of infrastructure and improvements. Different definitions can explain part of a large range.
 
-
+<br>
 
 ## Asset value is not annual tax capacity
 

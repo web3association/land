@@ -8,7 +8,7 @@ description: >-
 
 A property payment usually buys a package: access to a location, use of a building and sometimes maintenance or other services. Understanding land taxation begins by separating those elements.
 
-
+<br>
 
 ## What people produce
 
@@ -16,13 +16,13 @@ A building results from labour, materials, design, finance and coordination. Kee
 
 Drainage, remediation and access works can also count as improvements, so a tax system needs clear rules for recognising them.
 
-
+<br>
 
 ## What a location provides
 
 A site offers a particular position in relation to jobs, customers, transport and natural conditions. It can remain valuable even when its building is unusable.
 
-
+<br>
 
 ## The location part of rent
 
@@ -32,7 +32,7 @@ In economics, rent means a return above what is needed to keep a resource in use
 
 The key difference is in supply. Reducing the return to producing a building can discourage people from building it. Reducing the private return from an existing location does not make that location disappear.
 
-
+<br>
 
 ## Why the distinction matters
 
