@@ -431,6 +431,6 @@ Links lead to primary texts, reports, manuscripts, abstracts or publisher inform
 
 ## Further examples and official sources
 
-The pages on [South Korea](../real-world-land-tax-systems/south-korea-assessing-land-at-scale.md), [Singapore and Hong Kong](../background-and-related-reforms/singapore-and-hong-kong-public-land-leasing.md), and [current proposals and enabling legislation](../real-world-land-tax-systems/current-proposals-and-enabling-legislation.md) link to the relevant official and professional references.
+The pages on [South Korea](../real-world-land-tax-systems/south-korea-assessing-land-at-scale.md), [Singapore and Hong Kong](../background/singapore-and-hong-kong-public-land-leasing.md), and [current proposals and enabling legislation](../real-world-land-tax-systems/current-proposals-and-enabling-legislation.md) link to the relevant official and professional references.
 
 Related design reading includes [land value taxation in virtual worlds](https://blog.landeconomics.org/p/land-value-tax-in-online-games-and), an optional comparison outside this resource's physical-land focus.
