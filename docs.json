@@ -95,8 +95,8 @@
       {
         "group": "Background",
         "pages": [
-          "background-and-related-reforms/henry-george-and-progress-and-poverty",
-          "background-and-related-reforms/singapore-and-hong-kong-public-land-leasing"
+          "background/henry-george-and-progress-and-poverty",
+          "background/singapore-and-hong-kong-public-land-leasing"
         ]
       },
       {
@@ -253,11 +253,11 @@
     },
     {
       "source": "/land/background-and-related-reforms/henry-george-and-progress-and-poverty",
-      "destination": "/background-and-related-reforms/henry-george-and-progress-and-poverty"
+      "destination": "/background/henry-george-and-progress-and-poverty"
     },
     {
       "source": "/land/background-and-related-reforms/singapore-and-hong-kong-public-land-leasing",
-      "destination": "/background-and-related-reforms/singapore-and-hong-kong-public-land-leasing"
+      "destination": "/background/singapore-and-hong-kong-public-land-leasing"
     },
     {
       "source": "/land/resources/connections-to-money-and-organisational-reform",
@@ -282,6 +282,14 @@
     {
       "source": "/resources/resources-and-further-reading",
       "destination": "/resources/sources-and-further-reading"
+    },
+    {
+      "source": "/background-and-related-reforms/henry-george-and-progress-and-poverty",
+      "destination": "/background/henry-george-and-progress-and-poverty"
+    },
+    {
+      "source": "/background-and-related-reforms/singapore-and-hong-kong-public-land-leasing",
+      "destination": "/background/singapore-and-hong-kong-public-land-leasing"
     }
   ]
 }

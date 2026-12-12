@@ -59,10 +59,10 @@
 * [South Korea: assessing land at scale](real-world-land-tax-systems/south-korea-assessing-land-at-scale.md)
 * [Current proposals and enabling legislation](real-world-land-tax-systems/current-proposals-and-enabling-legislation.md)
 
-## Background <a href="#background-and-related-reforms" id="background-and-related-reforms"></a>
+## Background
 
-* [Henry George and Progress and Poverty](background-and-related-reforms/henry-george-and-progress-and-poverty.md)
-* [Public land leasing, community land trusts and value capture](background-and-related-reforms/singapore-and-hong-kong-public-land-leasing.md)
+* [Henry George and Progress and Poverty](background/henry-george-and-progress-and-poverty.md)
+* [Public land leasing, community land trusts and value capture](background/singapore-and-hong-kong-public-land-leasing.md)
 
 ## Resources
 
