@@ -15,6 +15,8 @@ Related resources examine other institutions—the wider tax system, money, orga
 ## Politics2
 
 * [**Nationalism**](https://docs.nationalism.io)**:** Examines self-determination alongside [devolution, federalism and regional autonomy](https://docs.nationalism.io/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy), where fiscal capacity is a practical limit on self-government. Read it alongside [local revenue, regional inequality and equalisation](../policy-design-and-transition/local-revenue-regional-inequality-and-equalisation.md) to see how a local land-value tax base can support territorial self-government and where equalisation between regions remains necessary.
+* [**Law**](https://law.politics2.org)**:** Examines what ownership means in law, fair notice, takings versus taxes and independent appeal rights, directly relevant to land-tax transitions and valuation appeals.
+* [**Governance**](https://governance.politics2.org)**:** Examines how communities govern public revenue and spending, set rates within clear mandates and separate technical valuation from political decisions and review.
 
 <br>
 
