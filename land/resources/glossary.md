@@ -33,4 +33,4 @@ These definitions describe how terms are used in this resource. Legal and assess
 | Tax base               | The value, interest, transaction or other measure to which a tax rate applies.                                                                                               |
 | Tax rate               | The fraction applied to the defined base. A rate on annual rent is not directly comparable with the same percentage of sale value.                                           |
 
-For the calculation consequences of these distinctions, see [Annual rent, sale value and tax rates](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md). The [reading list](resources-and-further-reading.md) provides sources for deeper study.
+For the calculation consequences of these distinctions, see [Annual rent, sale value and tax rates](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md). The [reading list](sources-and-further-reading.md) provides sources for deeper study.

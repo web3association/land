@@ -32,4 +32,4 @@ An undeveloped site can provide habitat, flood protection or public amenity that
 
 Communal and customary rights may not resemble an individually traded urban title. Identify who is liable and ensure the assumptions fit legitimate rights.
 
-The [Estonia and Baden-Württemberg systems](../real-world-land-tax-systems/estonia-and-baden-wurttemberg-land-based-tax-systems.md) and [reading appendix](../resources/resources-and-further-reading.md) provide administrative and tenure references.
+The [Estonia and Baden-Württemberg systems](../real-world-land-tax-systems/estonia-and-baden-wurttemberg-land-based-tax-systems.md) and [reading appendix](../resources/sources-and-further-reading.md) provide administrative and tenure references.

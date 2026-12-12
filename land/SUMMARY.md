@@ -66,7 +66,7 @@
 
 ## Resources
 
-* [Connections to related resources](resources/connections-to-money-and-organisational-reform.md)
+* [Connections to related resources](resources/connections-to-related-resources.md)
 * [Glossary](resources/glossary.md)
-* [Sources and further reading](resources/resources-and-further-reading.md)
+* [Sources and further reading](resources/sources-and-further-reading.md)
 * [Data, tools and implementation workflows](resources/data-tools-and-implementation-workflows.md)
