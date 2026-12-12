@@ -6,7 +6,7 @@ This resource has been created to bring together the core logic and reasoning be
 
 _George Lovegrove_
 
-
+<br>
 
 ## Disclaimers
 

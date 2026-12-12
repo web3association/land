@@ -2,7 +2,7 @@
 
 Related resources examine other institutions—the wider tax system, money, organisations and self-government—that interact with land ownership and public finance. Read them alongside land value taxation where those institutional questions overlap.
 
-
+<br>
 
 ## Economy2
 
@@ -10,13 +10,13 @@ Related resources examine other institutions—the wider tax system, money, orga
 * [**Money**](https://money.economy2.org)**:** Examines demurrage—a holding charge on monetary balances—which can alter portfolio choices between productive investment and buying existing land claims. Read it alongside land taxation to assess how monetary and land-holding incentives interact rather than assuming a monetary change alone directs saving into new production.
 * [**Contributionism**](https://docs.contributionism.io)**:** Examines rights, rewards and authority within organisations, including [how organisational reform relates to land and money](https://docs.contributionism.io/future-implications-and-broader-interpretations/relationship-to-land-money-and-wider-economic-reform). Read it to see how separating location rent from rewards for buildings and services connects with rewarding active contribution inside enterprises, while keeping each arrangement distinct.
 
-
+<br>
 
 ## Politics2
 
 * [**Nationalism**](https://docs.nationalism.io)**:** Examines self-determination alongside [devolution, federalism and regional autonomy](https://docs.nationalism.io/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy), where fiscal capacity is a practical limit on self-government. Read it alongside [local revenue, regional inequality and equalisation](../policy-design-and-transition/local-revenue-regional-inequality-and-equalisation.md) to see how a local land-value tax base can support territorial self-government and where equalisation between regions remains necessary.
 
-
+<br>
 
 ## Each case stands on its own
 

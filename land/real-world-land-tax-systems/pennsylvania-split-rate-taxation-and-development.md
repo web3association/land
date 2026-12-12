@@ -10,7 +10,7 @@ Pennsylvania provides an important body of evidence because several municipaliti
 
 The studies concern particular historical systems. They should be read as evidence about specified tax shifts rather than a general verdict on every form of LVT.
 
-
+<br>
 
 ## Construction across municipalities
 
@@ -18,7 +18,7 @@ The studies concern particular historical systems. They should be read as eviden
 
 This supports examining whether reducing the tax on improvements changes building activity. The size of an estimate still depends on the data, model and comparison used.
 
-
+<br>
 
 ## Density and the use of land
 
@@ -26,7 +26,7 @@ This supports examining whether reducing the tax on improvements changes buildin
 
 This is relevant to the claim that a tax shift can improve the use of scarce sites. It does not establish identical effects where planning prohibits additional homes or where demand is weak.
 
-
+<br>
 
 ## Pittsburgh and supporting conditions
 
@@ -34,7 +34,7 @@ This is relevant to the claim that a tax shift can improve the use of scarce sit
 
 That interpretation is more informative than attributing the whole building boom to a single change. It places the tax alongside the demand and policy conditions that made investment possible.
 
-
+<br>
 
 ## Why Pittsburgh and Altoona changed course
 
@@ -44,7 +44,7 @@ Two Pennsylvania cities abandoned their land-based taxes, and both are often cit
 
 **Altoona** phased in a land-only city property tax from 2002, completing it in 2011, and became the only US city to levy its municipal property tax on land alone. In June 2016 the council [informally agreed to return to taxing land and buildings](https://www.altoonamirror.com/news/local-news/2016/06/city-council-decides-to-cut-land-value-tax/) from the following year, with formal action left to the budget. Officials said the tax had not produced visible results and confused residents; some argued that high land rates discouraged buyers of vacant lots. Two features limited the reform. The city tax made up only about a quarter of residents' total property bills, while the county and school district continued to tax buildings. And because land made up only about a seventh of the city's assessed value, the land rate had to be very high to raise the same revenue.
 
-
+<br>
 
 ## What these cases show
 
@@ -58,7 +58,7 @@ Other points remain disputed. Supporters argue that land in Altoona was under-as
 
 Neither case shows that taxing land cannot work, nor that the reforms failed only because of poor implementation. Both identify conditions a durable reform needs to meet, which are discussed further in [Land rights, political resistance and durable reform](../policy-design-and-transition/land-rights-political-resistance-and-durable-reform.md).
 
-
+<br>
 
 ## Lessons for another locality
 

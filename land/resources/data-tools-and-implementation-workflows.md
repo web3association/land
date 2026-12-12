@@ -8,7 +8,7 @@ description: >-
 
 A practical LVT proposal needs a reproducible path from parcel records to assessments, tax bills and an evaluation plan. A map or a model is useful when its inputs, assumptions and limits can be inspected.
 
-
+<br>
 
 ## Build the baseline
 
@@ -16,7 +16,7 @@ Connect parcel identifiers and boundaries to taxable interests, site characteris
 
 Keep a versioned baseline so that reviewers can distinguish a changed assumption from a changed dataset. Protect personal information while publishing enough method and aggregate evidence for scrutiny.
 
-
+<br>
 
 ## Tools for different tasks
 
@@ -29,7 +29,7 @@ Keep a versioned baseline so that reviewers can distinguish a changed assumption
 
 The Center for Land Economics' [Cincinnati](https://landeconomics.org/reports/cincinnati-report), [Spokane](https://landeconomics.org/reports/spokane-report) and [Baltimore](https://landeconomics.org/reports/baltimore-report) reports offer examples of policy modelling and assessment analysis. Read their assumptions before transferring conclusions to another place.
 
-
+<br>
 
 ## Model a complete budget change
 
@@ -37,7 +37,7 @@ For a simple revenue-neutral shift, divide the target revenue by the covered ass
 
 Show the existing bill, proposed bill and net change. Distinguish property-level results from household outcomes: a parcel file alone may not reveal income, debts, rental arrangements or who receives public benefits.
 
-
+<br>
 
 ## Test assumptions and implementation
 

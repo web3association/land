@@ -8,7 +8,7 @@ description: >-
 
 The case for LVT combines an efficiency argument, a distributive principle and predictions about actual outcomes. These do not all have the same evidential status. This page reviews the kinds of evidence, then maps each main claim to its support and to what is still unknown.
 
-
+<br>
 
 ## Theoretical support
 
@@ -16,7 +16,7 @@ The fixed-location argument explains why taxing site rent differs from taxing th
 
 Theory alone does not establish the accuracy of a city's assessments, the political durability of its reform or the number of additional homes it will obtain. Those questions involve administration, institutions and behaviour.
 
-
+<br>
 
 ## Empirical studies
 
@@ -26,7 +26,7 @@ The [Danish evidence](../the-land-value-tax-mechanism/denmark-conflicting-eviden
 
 Evidence that a liability affects asset prices is not a direct test of tenant rents. Evidence about a shift away from building taxation is not an estimate of every possible additional land tax.
 
-
+<br>
 
 ## Models and operating systems
 
@@ -34,7 +34,7 @@ A parcel model can calculate how assessed bills change under a proposed rate. It
 
 An operating valuation system demonstrates administrative capability. It does not establish the effects of collecting a much larger share of land rent than that jurisdiction currently collects. Authorisation to adopt a policy is not evidence of its results.
 
-
+<br>
 
 ## The main limits
 
@@ -42,7 +42,7 @@ Many examples combine the tax change with other policies, and jurisdictions choo
 
 The [Welsh evidence review](https://www.gov.wales/sites/default/files/publications/2026-02/testing-land-valuation-methods-a-land-value-tax-for-wales-claims-and-contexts-report.pdf) finds limits to robust evidence for broad transformative claims. The [Lincoln Institute review](https://www.lincolninst.edu/publications/policy-focus-reports/assessing-theory-practice-land-value-taxation/) provides a wider account of theory and practice.
 
-
+<br>
 
 ## Claims and supporting material
 
@@ -69,7 +69,7 @@ The [Welsh evidence review](https://www.gov.wales/sites/default/files/publicatio
 
 [The progress argument](../problems-with-current-land-arrangements/who-receives-the-gains-from-progress.md) is a further case: George's historical theory and illustrative arithmetic establish a mechanism to investigate, not a universal wage path.
 
-
+<br>
 
 ## Priorities for a local proposal
 
@@ -83,7 +83,7 @@ Finally set up evaluation before implementation. Useful measures include constru
 
 The [data and tools workflow](../resources/data-tools-and-implementation-workflows.md) connects these tasks to parcel modelling and assessment review.
 
-
+<br>
 
 ## Reporting standard
 

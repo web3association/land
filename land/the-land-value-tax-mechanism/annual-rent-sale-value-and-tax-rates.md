@@ -8,7 +8,7 @@ description: >-
 
 A rate is meaningful only when its base is clear. A percentage of annual site rent is different from the same percentage of land's sale value.
 
-
+<br>
 
 ## A yearly flow and an asset price
 
@@ -18,7 +18,7 @@ Sale value is what someone pays now for the land and its expected future net ben
 
 The bills match in these examples, but the percentages refer to different things. Collecting all annual site rent would not mean charging the land's entire sale price each year.
 
-
+<br>
 
 ## The tax can change the sale value
 
@@ -35,7 +35,7 @@ In the simplest case, with constant rent and a 4% discount rate, a tax at rate _
 
 Collecting most of the rent this way needs a very high rate on a shrinking price, so a proposal on that scale is better defined as a share of annual rental value.
 
-
+<br>
 
 ## Keep calculations consistent
 

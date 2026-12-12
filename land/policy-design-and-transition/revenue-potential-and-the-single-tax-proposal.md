@@ -11,7 +11,7 @@ Land can be a substantial source of public revenue. Whether it can replace every
 
 The reasoning for a useful partial shift does not depend on accepting the single-tax proposal.
 
-
+<br>
 
 ## What the headline estimates measure
 
@@ -23,7 +23,7 @@ Applying an illustrative annual rental yield of 4–5% to that range produces ro
 
 A defensible forecast needs direct attention to annual site rent, the actual taxable interests and the effects of the complete reform.
 
-
+<br>
 
 ## From potential rent to spendable revenue
 
@@ -33,7 +33,7 @@ Capitalisation can reduce land's sale value without reducing the underlying site
 
 [Dan Neidle's 2026 model](https://taxpolicy.org.uk/2026/07/12/what-would-a-land-value-tax-actually-do/) provides a UK example of the rates and distribution involved in replacing council tax and stamp duty on homes in England. Model results depend on their assumptions and are not observed outcomes.
 
-
+<br>
 
 ## An immobile base can still fluctuate
 
@@ -43,7 +43,7 @@ A fixed percentage of current sale value produces changing receipts. A fixed-rev
 
 [Larson and Shui's Phoenix-area study](https://www.fhfa.gov/sites/default/files/documents/wp2001.pdf) finds greater cyclicality in simulated land-tax receipts than in a base-period revenue-neutral property tax. This is setting-specific evidence against assuming automatic stability.
 
-
+<br>
 
 ## What the Henry George theorem establishes
 
@@ -51,7 +51,7 @@ A fixed percentage of current sale value produces changing receipts. A fixed-rev
 
 These results make the relationship important to investigate. They do not empirically establish that every country's existing expenditure can be paid entirely from land rent. Community size, spending types, external effects and institutions matter.
 
-
+<br>
 
 ## How to assess a concrete proposal
 

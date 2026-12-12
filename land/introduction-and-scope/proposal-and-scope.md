@@ -10,7 +10,7 @@ A land value tax, or LVT, is a recurring tax on the assessed value of a site, ex
 
 The proposal combines two ideas: valuable locations should contribute to shared needs, and people should keep the rewards from useful work and improvement.
 
-
+<br>
 
 ## The argument in six steps
 
@@ -23,7 +23,7 @@ The proposal combines two ideas: valuable locations should contribute to shared 
 
 The sections that follow develop these steps.
 
-
+<br>
 
 ## What would change?
 
@@ -31,7 +31,7 @@ One route is to reduce taxes on buildings while increasing the charge on land, k
 
 LVT defines what is taxed. It does not specify a rate, a complete budget or a single ownership system, and a limited tax shift is a different proposal from collecting nearly all site rent.
 
-
+<br>
 
 ## Which choice produces which benefit?
 
@@ -44,7 +44,7 @@ LVT defines what is taxed. It does not specify a rate, a complete budget or a si
 
 The benefits depend on the whole package. Adding a land charge leaves existing building taxes in place unless the reform also reduces them. A credible proposal defines what is taxed, names the taxes removed, maintains assessments and shows who gains and who loses.
 
-
+<br>
 
 ## What this resource examines
 

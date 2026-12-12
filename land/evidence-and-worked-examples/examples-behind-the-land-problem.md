@@ -11,7 +11,7 @@ These examples support different parts of the diagnosis: public investment and l
 
 They are not evaluations of the same policy. Observed outcomes, historical estimates and modelled proposals need to remain distinguishable.
 
-
+<br>
 
 ## Public investment: the Jubilee Line Extension
 
@@ -19,7 +19,7 @@ London's Jubilee Line Extension opened in 1999 at a cost of about £3.5 billion.
 
 The example illustrates how publicly financed access can be reflected in nearby site values. It does not imply that all project benefits appear in land prices or that every transport project increases every neighbouring value. Nor does it directly measure what an LVT would have collected.
 
-
+<br>
 
 ## Different uses of urban land: Urban3 and Detroit
 
@@ -31,7 +31,7 @@ Revenue per acre concerns total property value and fiscal productivity. It is no
 
 Those are model outputs for a particular proposed reform. They are not observed effects on construction, rents or household welfare. The [proposals page](../real-world-land-tax-systems/current-proposals-and-enabling-legislation.md) distinguishes the estimator from legal adoption and implementation.
 
-
+<br>
 
 ## Purchasing power and constrained supply: Help to Buy
 
@@ -41,7 +41,7 @@ The comparison shows why the local ability to build matters. The study measures 
 
 The policy question is how purchasing support, feasible supply and collection of location value interact.
 
-
+<br>
 
 ## Improvements and tax bills: England's business rates
 
@@ -49,7 +49,7 @@ Because business rates follow a property's rental value, improving premises can 
 
 The relief illustrates recognition of an improvement-tax problem. Its existence does not quantify the effect of removing building taxation permanently.
 
-
+<br>
 
 ## What to take from the examples
 

@@ -10,7 +10,7 @@ Operating systems show how land-based taxation can be organised in practice. The
 
 Estonia and Baden-Württemberg are useful administrative examples, but neither should be treated as an experiment proving every proposed benefit of a high-rate LVT.
 
-
+<br>
 
 ## Estonia
 
@@ -20,7 +20,7 @@ The [official guidance](https://www.emta.ee/en/private-client/taxes-and-payment/
 
 The relevant lesson is that the visible payment can reflect several policy layers. Comparing a headline rate without the valuation date, reliefs and transition rules can be misleading.
 
-
+<br>
 
 ## Baden-Württemberg
 
@@ -28,7 +28,7 @@ From 2025, Baden-Württemberg's Grundsteuer B uses a modified land-value model. 
 
 Building value does not enter that basic valuation. However, adjustments apply to categories including predominantly residential use. Agricultural taxation is a separate part of the system. It is therefore important to describe the actual modified model rather than call it an identical uniform charge on every site.
 
-
+<br>
 
 ## What these cases establish
 
@@ -36,7 +36,7 @@ They demonstrate that institutions can identify land interests, assess a land-ba
 
 They do not, by their existence alone, identify how much development or redistribution is caused by the tax. Those claims require outcome data and an appropriate comparison.
 
-
+<br>
 
 ## How to evaluate transferability
 

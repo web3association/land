@@ -8,7 +8,7 @@ description: >-
 
 A location is valuable because of what it makes accessible. A small site near jobs, customers and transport can offer more than a large area far from them. People therefore compete for particular places, rather than for interchangeable pieces of ground.
 
-
+<br>
 
 ## Scarcity is about access
 
@@ -16,7 +16,7 @@ A business may need passing customers and delivery routes. A household may need 
 
 More homes can be built and infrastructure can improve other places. Neither creates a second site at exactly the same address with the same relationship to everything around it. That is what fixed location supply means; the supply of housing and serviced sites can still grow.
 
-
+<br>
 
 ## Several sources create site value
 
@@ -26,7 +26,7 @@ Surrounding activity matters too. Residents provide customers, businesses provid
 
 An owner can contribute to these advantages as a resident, employer or investor. No owner individually creates the whole network from which the site benefits.
 
-
+<br>
 
 ## How access becomes rent
 
@@ -34,7 +34,7 @@ Where one location gives better access to customers, businesses can gain more th
 
 A new station works the same way. It can improve access while raising surrounding site rents and prices, so travellers and landowners benefit together.
 
-
+<br>
 
 ## From value creation to distribution
 

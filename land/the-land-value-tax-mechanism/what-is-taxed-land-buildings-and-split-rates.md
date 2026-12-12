@@ -8,7 +8,7 @@ description: >-
 
 LVT applies to the assessed value of a site, excluding buildings and other qualifying improvements. It taxes value rather than area: a small valuable location can attract a higher charge than a large low-value one.
 
-
+<br>
 
 ## Define what is being valued
 
@@ -16,7 +16,7 @@ Assessment needs a date, a liable owner and assumptions about permitted uses. Ac
 
 A valuable empty site can owe tax even without rental income. A restricted rural site should be assessed for its lawful uses, not for prohibited urban development. The treatment of drainage, remediation and other work on the ground must also be clear.
 
-
+<br>
 
 ## Compare three tax bases
 
@@ -30,7 +30,7 @@ Consider £300,000 of land and £300,000 of buildings.
 
 A split-rate system keeps a building charge at a lower rate than land. It can be an intermediate step towards a land-only base.
 
-
+<br>
 
 ## Different charges do different jobs
 

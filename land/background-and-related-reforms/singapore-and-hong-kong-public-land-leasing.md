@@ -10,7 +10,7 @@ An annual LVT is one way to distribute location value. Public leasing, community
 
 Comparing them requires asking who holds the land, who may use it, how value is collected and who benefits.
 
-
+<br>
 
 ## Public land leasing
 
@@ -32,7 +32,7 @@ Retaining public title does not automatically ensure ongoing public collection o
 
 These are complete land, housing and fiscal systems. Their growth or affordability outcomes cannot be attributed to public title alone, or transferred directly to an annual tax on privately held sites.
 
-
+<br>
 
 ## Community land trusts
 
@@ -42,7 +42,7 @@ Community land trusts can retain land while households or other occupiers hold r
 
 Its lease payments need not equal full market site rent. It is a tenure and affordability institution, not a general land tax.
 
-
+<br>
 
 ## Development and infrastructure value capture
 
@@ -50,7 +50,7 @@ Charges connected to permissions, development or infrastructure can collect part
 
 The [OECD and Lincoln Institute compendium](https://www.oecd.org/en/publications/global-compendium-of-land-value-capture-policies_4f9559ee-en.html) compares these instruments. Upfront charges can fund investment but may also affect project finance and the timing of development. Their effects depend on the base, trigger and surrounding rules.
 
-
+<br>
 
 ## Self-assessed and Harberger arrangements
 
@@ -58,7 +58,7 @@ The [OECD and Lincoln Institute compendium](https://www.oecd.org/en/publications
 
 This is a distinct mechanism, not simply an easier way to assess an ordinary LVT. A comparison must consider forced sale, improvements and the security of homes or businesses.
 
-
+<br>
 
 ## Compare the mechanisms
 

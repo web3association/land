@@ -9,7 +9,7 @@ description: >-
 
 Imagine three neighbouring sites with the same area, access and planning permission. Each has an assessed land value of £300,000. One contains a home, one an apartment building and one is empty. The figures are illustrative and use unchanged starting assessments.
 
-
+<br>
 
 ## The existing tax
 
@@ -24,7 +24,7 @@ Suppose the town charges 1% a year on land and buildings together.
 
 The apartment property pays four times as much as the empty plot, although their sites are worth the same.
 
-
+<br>
 
 ## Collecting the same amount from land
 
@@ -39,7 +39,7 @@ The town removes the building tax and raises £21,000 from the £900,000 land ba
 
 The town collects the same total, but individual bills change. The home pays more here because it has less building value than the average site in this town: £300,000 against £400,000. On an equally valued site, a home with more building value than the average would see its bill fall.
 
-
+<br>
 
 ## What the comparison shows
 
